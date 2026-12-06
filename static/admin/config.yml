@@ -129,7 +129,6 @@ collections:
   - name: pages
     label: "Тексти сторінок"
     format: json
-    editor: { preview: false }
     files:
       - name: home
         label: "Головна"
@@ -288,7 +287,7 @@ collections:
     format: json
     editor: { preview: false }
     files:
-      - name: contacts
+      - name: company
         label: "Контакти компанії"
         file: content/settings/contacts.json
         fields:

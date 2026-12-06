@@ -1,0 +1,7 @@
+/* Додаткові стилі лише для предпросмотру в адмінці */
+body{background:var(--milk,#F6F1E9)}
+.wl-preview-note{margin:12px 0;padding:14px 18px;border:1px dashed var(--sand,#C9B08C);border-radius:8px;color:var(--sand-d,#9C8160);font-size:14px;background:rgba(201,176,140,.08)}
+.wl-preview .g-item{position:relative;cursor:default}
+.wl-badge{position:absolute;top:10px;left:10px;background:var(--graphite,#2B2A28);color:#fff;font-size:12px;padding:4px 10px;border-radius:999px}
+.wl-tags{position:absolute;left:10px;bottom:10px;right:10px;background:rgba(246,241,233,.92);color:var(--ink,#1E1D1B);font-size:12px;padding:5px 9px;border-radius:6px}
+.wl-preview .hero{min-height:560px}
