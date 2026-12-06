@@ -1,0 +1,61 @@
+{
+  "title": "Кухня в ЖК «Альтаїр»",
+  "slug": "zhk-altair-kukhnia",
+  "published": true,
+  "order": 5,
+  "featured": false,
+  "place": "ЖК «Альтаїр», Одеса",
+  "categories": [
+    "kukhni",
+    "fasady"
+  ],
+  "lead": "Лаконічна кухня без видимих ручок.",
+  "text": "На нижніх фасадах — прихована фрезерована ручка, на верхніх модулях — врізний профіль Gola. Підйомники Aventos HF, напрямні Blum та петлі з дотягувачами роблять кухню зручною щодня.",
+  "features": [
+    "Фасади: МДФ, фарба + лак",
+    "Корпус ДСП Swiss Krono, стільниця Egger",
+    "Прихована фрезерована ручка та профіль Gola",
+    "Підйомники Aventos HF, напрямні Blum",
+    "Врізне LED-підсвічування робочої поверхні"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/zhk-altair-kukhnia-01.jpg",
+      "main": true,
+      "cats": [
+        "kukhni",
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-altair-kukhnia-02.jpg",
+      "main": false,
+      "cats": [
+        "kukhni",
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-altair-kukhnia-03.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-altair-kukhnia-04.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-altair-kukhnia-05.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    }
+  ],
+  "videos": []
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Дитяча в мансарді",
+  "slug": "dytiacha-v-mansardi",
+  "published": true,
+  "order": 8,
+  "featured": false,
+  "place": "Будинок, Одеса",
+  "categories": [
+    "indyvidualni"
+  ],
+  "lead": "Сучасна дитяча в мансардному просторі.",
+  "text": "Полиці та журнальний столик — на металевому каркасі зі стільницями з масиву дуба. Натуральний «живий край» зберіг природний вигин дерева, а покриття олією Osmo підкреслило його текстуру. Тепле дерево в поєднанні з металом створює інтер’єр, який залишається актуальним роками.",
+  "features": [
+    "Металевий каркас + масив дуба з «живим краєм»",
+    "Покриття олією Osmo",
+    "Натуральна колірна гама"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/dytiacha-v-mansardi-01.jpg",
+      "main": true,
+      "cats": [
+        "shafy",
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/dytiacha-v-mansardi-02.jpg",
+      "main": false,
+      "cats": [
+        "spalni",
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/dytiacha-v-mansardi-03.jpg",
+      "main": false,
+      "cats": [
+        "spalni",
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/dytiacha-v-mansardi-04.jpg",
+      "main": false,
+      "cats": [
+        "shafy",
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/dytiacha-v-mansardi-05.jpg",
+      "main": false,
+      "cats": [
+        "tumby",
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/dytiacha-v-mansardi-06.jpg",
+      "main": false,
+      "cats": [
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/dytiacha-v-mansardi-07.jpg",
+      "main": false,
+      "cats": [
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/dytiacha-v-mansardi-08.jpg",
+      "main": false,
+      "cats": [
+        "indyvidualni"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "file": "/media/uploads/dytiacha-v-mansardi-video-01.mp4"
+    },
+    {
+      "file": "/media/uploads/dytiacha-v-mansardi-video-02.mp4"
+    }
+  ]
+}

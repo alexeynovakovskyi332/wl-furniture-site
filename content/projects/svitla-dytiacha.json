@@ -1,0 +1,55 @@
+{
+  "title": "Світла дитяча кімната",
+  "slug": "svitla-dytiacha",
+  "published": true,
+  "order": 9,
+  "featured": false,
+  "place": "Квартира, Одеса",
+  "categories": [
+    "indyvidualni"
+  ],
+  "lead": "Дитяча, де все просто, світло і з любов’ю.",
+  "text": "Подвісний столик і дзеркало з підсвічуванням не займають місця на підлозі й залишають простір для гри.",
+  "features": [
+    "Подвісний столик",
+    "Дзеркало з підсвічуванням"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/svitla-dytiacha-01.jpg",
+      "main": true,
+      "cats": [
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/svitla-dytiacha-02.jpg",
+      "main": false,
+      "cats": [
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/svitla-dytiacha-03.jpg",
+      "main": false,
+      "cats": [
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/svitla-dytiacha-04.jpg",
+      "main": false,
+      "cats": [
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/svitla-dytiacha-05.jpg",
+      "main": false,
+      "cats": [
+        "indyvidualni"
+      ]
+    }
+  ],
+  "videos": []
+}

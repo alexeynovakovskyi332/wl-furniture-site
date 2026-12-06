@@ -1,0 +1,35 @@
+{
+  "title": "Шафа з висувними кошиками",
+  "slug": "shafa-z-vysuvnymy-koshykamy",
+  "published": true,
+  "order": 13,
+  "featured": false,
+  "place": "Квартира, Одеса",
+  "categories": [
+    "shafy"
+  ],
+  "lead": "Біла шафа до стелі з антресолями.",
+  "text": "Всередині — штанга для одягу та висувні кошики, до яких зручно діставати.",
+  "features": [
+    "Антресолі",
+    "Висувні кошики",
+    "Штанга для одягу"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/shafa-z-vysuvnymy-koshykamy-01.jpg",
+      "main": true,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/shafa-z-vysuvnymy-koshykamy-02.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    }
+  ],
+  "videos": []
+}

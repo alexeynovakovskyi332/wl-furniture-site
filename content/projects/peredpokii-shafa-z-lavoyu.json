@@ -1,0 +1,35 @@
+{
+  "title": "Передпокій: шафа з лавою",
+  "slug": "peredpokii-shafa-z-lavoyu",
+  "published": true,
+  "order": 11,
+  "featured": false,
+  "place": "Квартира, Одеса",
+  "categories": [
+    "shafy"
+  ],
+  "lead": "Шафа до стелі та зручна лава біля входу.",
+  "text": "Шафа до стелі з білими фасадами та довгими вертикальними ручками. Поруч — панель під дерево з лавою: місце, щоб сісти і взутися, і зберігання під сидінням.",
+  "features": [
+    "Шафа до стелі",
+    "Лава зі зберіганням",
+    "Панель під дерево"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/peredpokii-shafa-z-lavoyu-01.jpg",
+      "main": true,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/peredpokii-shafa-z-lavoyu-02.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    }
+  ],
+  "videos": []
+}

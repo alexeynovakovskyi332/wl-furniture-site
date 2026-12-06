@@ -1,0 +1,176 @@
+{
+  "title": "Будинок у Совіньйоні: кухня, вітальня та передпокій",
+  "slug": "budynok-kukhnia-vitalnia",
+  "published": true,
+  "order": 1,
+  "featured": true,
+  "place": "Котеджне містечко «Совіньйон», Одеса",
+  "categories": [
+    "kukhni",
+    "vitalni",
+    "shafy"
+  ],
+  "lead": "Меблі для всього першого поверху в єдиній стилістиці — від передпокою до кухні.",
+  "text": "Кухня з верхніми фасадами з вертикальними рейками, високими пеналами до стелі, вбудованими духовими шафами та скляною вітриною з підсвічуванням. У вітальні — ТВ-зона з підсвіченою стіновою панеллю та низькою тумбою, у передпокої — шафа до стелі з лавою та підсвічуванням знизу.\n\nРейкові стінові панелі та дзеркальні вставки між зонами об’єднують простір в одне ціле. У цьому ж будинку ми виготовили шафу для спальні та шафу під скосом мансарди.",
+  "features": [
+    "Кухня: фасади з рейками, пенали до стелі, вбудована техніка",
+    "Скляна вітрина з підсвічуванням",
+    "Шухляди з органайзерами, підсвічування робочої зони",
+    "ТВ-панель з контурним підсвічуванням",
+    "Шафа в передпокої з лавою та LED-підсвічуванням",
+    "Шафа в спальні та шафа під скосом мансарди"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-01.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-02.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-03.jpg",
+      "main": false,
+      "cats": [
+        "vitalni",
+        "tumby"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-04.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-05.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-06.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-07.jpg",
+      "main": false,
+      "cats": [
+        "vitalni"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-08.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-09.jpg",
+      "main": false,
+      "cats": [
+        "kukhni",
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-10.jpg",
+      "main": false,
+      "cats": [
+        "kukhni",
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-11.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-12.jpg",
+      "main": false,
+      "cats": [
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-13.jpg",
+      "main": false,
+      "cats": [
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-14.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-15.jpg",
+      "main": false,
+      "cats": []
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-16.jpg",
+      "main": true,
+      "cats": [
+        "vitalni"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-17.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-18.jpg",
+      "main": false,
+      "cats": [
+        "shafy",
+        "spalni"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-19.jpg",
+      "main": false,
+      "cats": [
+        "shafy",
+        "spalni"
+      ]
+    },
+    {
+      "image": "/media/uploads/budynok-kukhnia-vitalnia-20.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "file": "/media/uploads/budynok-kukhnia-vitalnia-video-01.mp4"
+    },
+    {
+      "file": "/media/uploads/budynok-kukhnia-vitalnia-video-02.mp4"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Кухня в ЖК «Кадор»",
+  "slug": "zhk-kador-kukhnia",
+  "published": true,
+  "order": 4,
+  "featured": false,
+  "place": "ЖК «Кадор», Одеса",
+  "categories": [
+    "kukhni",
+    "fasady"
+  ],
+  "lead": "Кухня з фарбованими фасадами, вбудованою технікою та підсвічуванням.",
+  "text": "Фасади з фарбованого МДФ під лаком ми пофарбували у власному малярному цеху. Внутрішнє наповнення — на фурнітурі Blum з карго Starex, стільниця — Egger.",
+  "features": [
+    "Фасади: фарбований МДФ + лак",
+    "Фурнітура Blum, карго Starex",
+    "Стільниця Egger",
+    "Вбудована техніка та врізне підсвічування"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/zhk-kador-kukhnia-01.jpg",
+      "main": true,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-kador-kukhnia-02.jpg",
+      "main": false,
+      "cats": [
+        "kukhni",
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-kador-kukhnia-03.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-kador-kukhnia-04.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-kador-kukhnia-05.jpg",
+      "main": false,
+      "cats": [
+        "kukhni",
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-kador-kukhnia-06.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-kador-kukhnia-07.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-kador-kukhnia-08.jpg",
+      "main": false,
+      "cats": [
+        "kukhni",
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-kador-kukhnia-09.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "file": "/media/uploads/zhk-kador-kukhnia-video-01.mp4"
+    }
+  ]
+}

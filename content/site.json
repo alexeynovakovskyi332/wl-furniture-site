@@ -1,0 +1,10 @@
+{
+  "_note": "Технічні налаштування (не в адмінці). При запуску на домені: url = справжній домен, demo = false.",
+  "url": "https://wlfurniture.com.ua",
+  "demo": true,
+  "name": "WL Furniture",
+  "lang": "uk",
+  "hours_schema": "Mo-Fr 09:00-18:00",
+  "gtm_id": "",
+  "form_endpoint": ""
+}

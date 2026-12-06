@@ -1,0 +1,8 @@
+{
+  "name": "wl-furniture-site",
+  "private": true,
+  "description": "Сайт WL Furniture. Збірка — Python (build/build.py); Node потрібен лише для плагіна кешу Netlify.",
+  "devDependencies": {
+    "netlify-plugin-cache": "^1.0.3"
+  }
+}

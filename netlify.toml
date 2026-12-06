@@ -1,0 +1,13 @@
+# Збірка сайту на Netlify: Python-скрипт читає content/ і media/ та пише готовий сайт у public/
+[build]
+  command = "python3 build/build.py public"
+  publish = "public"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
+
+# Зберігати оброблені фото/відео між збірками, щоб кожна збірка була швидкою
+[[plugins]]
+  package = "netlify-plugin-cache"
+  [plugins.inputs]
+    paths = [".cache"]

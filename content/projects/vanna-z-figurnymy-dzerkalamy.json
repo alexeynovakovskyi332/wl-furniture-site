@@ -1,0 +1,80 @@
+{
+  "title": "Ванна з фігурними дзеркалами",
+  "slug": "vanna-z-figurnymy-dzerkalamy",
+  "published": true,
+  "order": 7,
+  "featured": false,
+  "place": "Квартира, Одеса",
+  "categories": [
+    "tumby",
+    "indyvidualni"
+  ],
+  "lead": "Ванна кімната, де кожен елемент зроблено під простір.",
+  "text": "Фігурні дзеркала виготовлені за індивідуальним шаблоном. Перегородка — шпонований МДФ під вологостійким поліуретановим лаком, стільниця з інтегрованою раковиною — з кварцового агломерату. Знайшлося місце і для пральної машини.",
+  "features": [
+    "Фігурні дзеркала за індивідуальним шаблоном",
+    "Перегородка: шпонований МДФ + вологостійкий лак",
+    "Стільниця з інтегрованою раковиною з кварцового агломерату",
+    "ДСП Egger, фурнітура Blum"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/vanna-z-figurnymy-dzerkalamy-01.jpg",
+      "main": true,
+      "cats": [
+        "tumby",
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/vanna-z-figurnymy-dzerkalamy-02.jpg",
+      "main": false,
+      "cats": [
+        "tumby",
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/vanna-z-figurnymy-dzerkalamy-03.jpg",
+      "main": false,
+      "cats": [
+        "tumby",
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/vanna-z-figurnymy-dzerkalamy-04.jpg",
+      "main": false,
+      "cats": [
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/vanna-z-figurnymy-dzerkalamy-05.jpg",
+      "main": false,
+      "cats": [
+        "tumby",
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/vanna-z-figurnymy-dzerkalamy-06.jpg",
+      "main": false,
+      "cats": [
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/vanna-z-figurnymy-dzerkalamy-07.jpg",
+      "main": false,
+      "cats": [
+        "indyvidualni"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "file": "/media/uploads/vanna-z-figurnymy-dzerkalamy-video-01.mp4"
+    }
+  ]
+}

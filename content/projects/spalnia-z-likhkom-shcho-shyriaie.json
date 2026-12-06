@@ -1,0 +1,137 @@
+{
+  "title": "Спальня з ліжком, що «ширяє», і гардеробна",
+  "slug": "spalnia-z-likhkom-shcho-shyriaie",
+  "published": true,
+  "order": 6,
+  "featured": true,
+  "place": "Квартира, Одеса",
+  "categories": [
+    "spalni",
+    "garderobni",
+    "tumby",
+    "indyvidualni"
+  ],
+  "lead": "Спальня з акцентом на легкість і функціональність.",
+  "text": "Головний акцент — ліжко з ефектом «ширяння»: ми розробили індивідуальний металокаркас зі зміщеною до центру опорою, а вбудоване підсвічування підсилює відчуття легкості. Центральна перегородка з МДФ у шпоні дуба під поліуретановим лаком з одного боку тримає ТВ-тумбу, з іншого — косметичний столик. Усередині — прихований кабель-канал для телевізора, підсвічування та розеток.\n\nПоруч — гардеробна за дверима з тонованого скла в чорному профілі: білі полиці з підсвічуванням, штанги, шухляди та ніша для прасувальної дошки.",
+  "features": [
+    "Ліжко на індивідуальному металокаркасі з підсвічуванням",
+    "Перегородка: МДФ у шпоні дуба, поліуретановий лак",
+    "ТВ-тумба та косметичний столик у перегородці",
+    "Прихований кабель-канал",
+    "Гардеробна за скляними дверима",
+    "ЛДСП Egger, фурнітура Blum"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-01.jpg",
+      "main": true,
+      "cats": [
+        "spalni",
+        "tumby"
+      ]
+    },
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-02.jpg",
+      "main": false,
+      "cats": [
+        "spalni"
+      ]
+    },
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-03.jpg",
+      "main": false,
+      "cats": [
+        "vitalni",
+        "spalni",
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-04.jpg",
+      "main": false,
+      "cats": [
+        "vitalni",
+        "spalni",
+        "tumby",
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-05.jpg",
+      "main": false,
+      "cats": [
+        "garderobni"
+      ]
+    },
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-06.jpg",
+      "main": false,
+      "cats": [
+        "garderobni"
+      ]
+    },
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-07.jpg",
+      "main": false,
+      "cats": [
+        "garderobni"
+      ]
+    },
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-08.jpg",
+      "main": false,
+      "cats": [
+        "garderobni"
+      ]
+    },
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-09.jpg",
+      "main": false,
+      "cats": [
+        "garderobni"
+      ]
+    },
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-10.jpg",
+      "main": false,
+      "cats": [
+        "garderobni"
+      ]
+    },
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-11.jpg",
+      "main": false,
+      "cats": []
+    },
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-12.jpg",
+      "main": false,
+      "cats": []
+    },
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-13.jpg",
+      "main": false,
+      "cats": [
+        "garderobni"
+      ]
+    },
+    {
+      "image": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-14.jpg",
+      "main": false,
+      "cats": [
+        "garderobni"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "file": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-video-01.mp4"
+    },
+    {
+      "file": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-video-02.mp4"
+    },
+    {
+      "file": "/media/uploads/spalnia-z-likhkom-shcho-shyriaie-video-03.mp4"
+    }
+  ]
+}

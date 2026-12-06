@@ -1,0 +1,35 @@
+{
+  "title": "Гардеробна з підсвіткою полиць",
+  "slug": "garderobna-z-pidsvitkoyu-polyts",
+  "published": true,
+  "order": 15,
+  "featured": false,
+  "place": "Квартира, Одеса",
+  "categories": [
+    "garderobni"
+  ],
+  "lead": "Тепле світло на кожній полиці.",
+  "text": "Бежева гардеробна в чорному каркасі з теплим LED-підсвічуванням кожної полиці та висувними шухлядами. Закривається високими розпашними фасадами з довгими ручками.",
+  "features": [
+    "LED-підсвічування полиць",
+    "Чорний каркас",
+    "Висувні шухляди"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/garderobna-z-pidsvitkoyu-polyts-01.jpg",
+      "main": true,
+      "cats": [
+        "garderobni"
+      ]
+    },
+    {
+      "image": "/media/uploads/garderobna-z-pidsvitkoyu-polyts-02.jpg",
+      "main": false,
+      "cats": [
+        "garderobni"
+      ]
+    }
+  ],
+  "videos": []
+}

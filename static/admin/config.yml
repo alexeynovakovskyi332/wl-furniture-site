@@ -1,0 +1,315 @@
+# Налаштування адмінки WL Furniture (Decap CMS)
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    create: "Адмінка: новий запис «{{slug}}»"
+    update: "Адмінка: зміни в «{{slug}}»"
+    delete: "Адмінка: видалено «{{slug}}»"
+    uploadMedia: "Адмінка: завантажено {{path}}"
+    deleteMedia: "Адмінка: видалено {{path}}"
+
+locale: uk
+publish_mode: simple
+media_folder: media/uploads
+public_folder: /media/uploads
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+
+collections:
+  # ---------------- ПРОЄКТИ ----------------
+  - name: projects
+    label: "Проєкти (портфоліо)"
+    label_singular: "проєкт"
+    description: "Реалізовані роботи. Фото з галочками категорій автоматично з'являються на сторінках «Меблі на замовлення»."
+    folder: content/projects
+    format: json
+    extension: json
+    create: true
+    delete: true
+    slug: "{{fields.slug}}"
+    identifier_field: title
+    summary: "{{fields.order}}. {{fields.title}}"
+    sortable_fields: ["order", "title"]
+    fields:
+      - { label: "Назва проєкту", name: title, widget: string, hint: "Напр.: Кухня в ЖК Консул" }
+      - label: "Адреса сторінки (латиницею)"
+        name: slug
+        widget: string
+        pattern: ["^[a-z0-9-]+$", "Тільки маленькі латинські літери, цифри та дефіс, напр. kukhnia-zhk-konsul"]
+        hint: "Буде в адресі: сайт/portfolio/ця-адреса/. Після публікації краще не змінювати."
+      - { label: "Показувати на сайті", name: published, widget: boolean, default: true }
+      - { label: "Порядок у портфоліо", name: order, widget: number, value_type: int, default: 100, hint: "Менше число — вище в списку (1, 2, 3…)." }
+      - { label: "Показувати на головній", name: featured, widget: boolean, default: false, hint: "На головній показуються перші 4 позначені проєкти." }
+      - { label: "Місце", name: place, widget: string, required: false, hint: "Напр.: ЖК Консул, Одеса" }
+      - label: "Категорії проєкту"
+        name: categories
+        widget: select
+        multiple: true
+        options: &cats
+          - { label: "Кухні", value: "kukhni" }
+          - { label: "Шафи", value: "shafy" }
+          - { label: "Гардеробні", value: "garderobni" }
+          - { label: "Вітальні", value: "vitalni" }
+          - { label: "Спальні", value: "spalni" }
+          - { label: "Тумби", value: "tumby" }
+          - { label: "Меблеві фасади", value: "fasady" }
+          - { label: "Індивідуальні меблі", value: "indyvidualni" }
+        hint: "Для фільтра в портфоліо та посилань на категорії."
+      - { label: "Короткий опис (під заголовком)", name: lead, widget: text, required: false }
+      - { label: "Текст про проєкт", name: text, widget: text, required: false, hint: "Абзаци розділяйте порожнім рядком." }
+      - label: "Особливості проєкту (список)"
+        name: features
+        widget: list
+        required: false
+        field: { label: "Пункт", name: item, widget: string }
+      - label: "Фото"
+        name: photos
+        widget: list
+        summary: "{{fields.image}}"
+        hint: "Порядок фото на сторінці проєкту = порядок у цьому списку (можна перетягувати)."
+        fields:
+          - { label: "Фото", name: image, widget: image, choose_url: false }
+          - { label: "Головне фото (обкладинка проєкту)", name: main, widget: boolean, default: false, required: false }
+          - label: "Показувати в галереї категорій"
+            name: cats
+            widget: select
+            multiple: true
+            required: false
+            options: *cats
+            hint: "Напр. фото кухні — «Кухні». Можна кілька або жодної."
+      - label: "Відео"
+        name: videos
+        widget: list
+        required: false
+        summary: "{{fields.file}}"
+        fields:
+          - { label: "Відеофайл (mp4)", name: file, widget: file, choose_url: false }
+
+  # ---------------- КАТЕГОРІЇ ----------------
+  - name: categories
+    label: "Категорії меблів"
+    label_singular: "категорію"
+    description: "Сторінки розділу «Меблі на замовлення». Галерея фото збирається автоматично з проєктів."
+    folder: content/categories
+    format: json
+    extension: json
+    create: false
+    delete: false
+    identifier_field: name
+    summary: "{{fields.order}}. {{fields.name}}"
+    sortable_fields: ["order"]
+    fields:
+      - { label: "Назва в меню та картці", name: name, widget: string }
+      - { label: "Порядок", name: order, widget: number, value_type: int }
+      - { label: "Підпис на картці", name: card, widget: string }
+      - { label: "Головне фото категорії", name: cover, widget: image, choose_url: false, required: false, hint: "Картка на головній та у «Меблі на замовлення», а також фото вгорі сторінки категорії." }
+      - { label: "Заголовок сторінки (H1)", name: h1, widget: string }
+      - { label: "Вступний текст", name: intro, widget: text }
+      - label: "Що виготовляємо (список)"
+        name: kinds
+        widget: list
+        field: { label: "Пункт", name: item, widget: string }
+      - { label: "Матеріали та фурнітура", name: materials, widget: text }
+      - &faq
+        label: "Питання та відповіді"
+        name: faq
+        widget: list
+        required: false
+        summary: "{{fields.q}}"
+        fields:
+          - { label: "Питання", name: q, widget: string }
+          - { label: "Відповідь", name: a, widget: text }
+      - &seo_title { label: "SEO: заголовок вкладки (title)", name: title, widget: string, hint: "Показується в Google та на вкладці браузера. До ~60 символів." }
+      - &seo_desc { label: "SEO: опис (description)", name: desc, widget: text, hint: "Показується під заголовком у Google. До ~155 символів." }
+
+  # ---------------- СТОРІНКИ ----------------
+  - name: pages
+    label: "Тексти сторінок"
+    format: json
+    editor: { preview: false }
+    files:
+      - name: home
+        label: "Головна"
+        file: content/pages/home.json
+        fields:
+          - *seo_title
+          - *seo_desc
+          - { label: "Надпис над заголовком", name: eyebrow, widget: string }
+          - { label: "Головний заголовок (H1)", name: h1, widget: string }
+          - { label: "Підзаголовок", name: sub, widget: text }
+          - { label: "«Чому обирають» — заголовок", name: advantages_title, widget: string }
+          - label: "«Чому обирають» — пункти"
+            name: advantages
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Велика цифра/текст (напр. 10+ або 3D)", name: mark, widget: string, required: false }
+              - label: "Або іконка"
+                name: icon
+                widget: select
+                required: false
+                options:
+                  - { label: "Виробництво (цех)", value: factory }
+                  - { label: "Повний цикл (стрілки)", value: cycle }
+                  - { label: "Дім і бізнес", value: homebiz }
+              - { label: "Заголовок", name: title, widget: string }
+              - { label: "Текст", name: text, widget: text }
+          - { label: "«Що ми виготовляємо» — заголовок", name: cats_title, widget: string }
+          - { label: "«Що ми виготовляємо» — підпис", name: cats_sub, widget: string }
+          - { label: "«Наші проєкти» — заголовок", name: projects_title, widget: string }
+          - { label: "«Наші проєкти» — підпис", name: projects_sub, widget: text }
+          - { label: "Відеоогляд — надпис", name: tour_eyebrow, widget: string }
+          - { label: "Відеоогляд — заголовок", name: tour_title, widget: string }
+          - { label: "Відеоогляд — текст", name: tour_text, widget: text }
+          - { label: "Етапи роботи — заголовок", name: steps_title, widget: string }
+          - { label: "Етапи роботи — підпис", name: steps_sub, widget: string }
+          - { label: "Виробництво — заголовок", name: production_title, widget: string }
+          - { label: "Виробництво — текст", name: production_text, widget: text }
+          - { label: "Матеріали — заголовок", name: materials_title, widget: string }
+          - { label: "Матеріали — текст", name: materials_sub, widget: text }
+          - label: "Матеріали — список"
+            name: materials
+            widget: list
+            field: { label: "Матеріал", name: item, widget: string }
+          - *faq
+
+      - name: catalog
+        label: "Меблі на замовлення (загальна)"
+        file: content/pages/catalog.json
+        fields:
+          - *seo_title
+          - *seo_desc
+          - { label: "Заголовок (H1)", name: h1, widget: string }
+          - { label: "Текст", name: lead, widget: text }
+
+      - name: portfolio
+        label: "Портфоліо"
+        file: content/pages/portfolio.json
+        fields:
+          - *seo_title
+          - *seo_desc
+          - { label: "Заголовок (H1)", name: h1, widget: string }
+          - { label: "Текст", name: lead, widget: text }
+
+      - name: services
+        label: "Послуги"
+        file: content/pages/services.json
+        fields:
+          - *seo_title
+          - *seo_desc
+          - { label: "Заголовок (H1)", name: h1, widget: string }
+          - { label: "Текст під заголовком", name: lead, widget: text }
+          - label: "Послуги (етапи)"
+            name: items
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Назва", name: title, widget: string }
+              - { label: "Опис", name: text, widget: text }
+          - { label: "Доставка — заголовок", name: delivery_title, widget: string }
+          - { label: "Доставка — текст", name: delivery_text, widget: text }
+          - { label: "Терміни та вартість — заголовок", name: terms_title, widget: string }
+          - { label: "Терміни та вартість — текст", name: terms_text, widget: text }
+          - *faq
+
+      - name: about
+        label: "Про нас"
+        file: content/pages/about.json
+        fields:
+          - *seo_title
+          - *seo_desc
+          - { label: "Заголовок (H1)", name: h1, widget: string }
+          - { label: "Текст", name: text, widget: text, hint: "Абзаци розділяйте порожнім рядком." }
+          - { label: "Фото поруч з текстом", name: image, widget: image, choose_url: false }
+          - { label: "Опис фото (для Google)", name: image_alt, widget: string, required: false }
+
+      - name: contacts
+        label: "Контакти (сторінка)"
+        file: content/pages/contacts.json
+        fields:
+          - *seo_title
+          - { label: "SEO: опис", name: desc, widget: text, hint: "Можна писати {телефон} і {графік} — підставляться автоматично." }
+          - { label: "Заголовок (H1)", name: h1, widget: string }
+          - { label: "Текст", name: lead, widget: text }
+          - { label: "Підпис під містом", name: city_note, widget: string }
+          - { label: "Заголовок форми", name: form_title, widget: string }
+
+      - name: common
+        label: "Спільні блоки (заявка, етапи, футер)"
+        file: content/pages/common.json
+        fields:
+          - { label: "Заявка — надпис", name: cta_eyebrow, widget: string }
+          - { label: "Заявка — заголовок", name: cta_title, widget: string }
+          - { label: "Заявка — текст", name: cta_text, widget: text }
+          - { label: "Вікно «Замовити замір» — текст", name: modal_text, widget: text, hint: "Можна писати {графік}." }
+          - { label: "Етапи роботи — заголовок (на сторінках категорій)", name: steps_title, widget: string }
+          - label: "Етапи роботи"
+            name: steps
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Етап", name: title, widget: string }
+              - { label: "Опис", name: text, widget: text }
+          - { label: "Вартість — заголовок", name: price_title, widget: string }
+          - { label: "Вартість — текст", name: price_intro, widget: text }
+          - label: "Вартість — від чого залежить"
+            name: price_factors
+            widget: list
+            field: { label: "Пункт", name: item, widget: string }
+          - { label: "Заголовок блоку питань", name: faq_title, widget: string }
+          - { label: "Текст у футері", name: footer_text, widget: text, hint: "Абзаци розділяйте порожнім рядком." }
+
+      - name: thanks
+        label: "Сторінка «Дякуємо»"
+        file: content/pages/thanks.json
+        fields:
+          - { label: "Заголовок", name: h1, widget: string }
+          - { label: "Текст", name: lead, widget: text, hint: "Можна писати {графік}." }
+          - { label: "Додатковий текст", name: text, widget: string }
+
+      - name: privacy
+        label: "Політика конфіденційності"
+        file: content/pages/privacy.json
+        fields:
+          - label: "Розділи"
+            name: sections
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Заголовок", name: title, widget: string }
+              - { label: "Текст", name: text, widget: text, hint: "Можна писати {телефон}." }
+
+  # ---------------- НАЛАШТУВАННЯ ----------------
+  - name: settings
+    label: "Налаштування"
+    format: json
+    editor: { preview: false }
+    files:
+      - name: contacts
+        label: "Контакти компанії"
+        file: content/settings/contacts.json
+        fields:
+          - { label: "Телефон", name: phone_display, widget: string, hint: "Як показувати на сайті, напр. 063 057 10 76" }
+          - { label: "Instagram — посилання", name: instagram, widget: string }
+          - { label: "Instagram — нікнейм", name: instagram_handle, widget: string, hint: "Напр. @wl_furniture_od" }
+          - { label: "Місто", name: city, widget: string }
+          - { label: "Графік роботи", name: hours, widget: string, hint: "Напр. Пн–Пт, 9:00–18:00" }
+      - name: design
+        label: "Оформлення: головний екран, відео, фони"
+        file: content/settings/design.json
+        fields:
+          - { label: "Головне фото першого екрана (горизонтальне)", name: hero_image, widget: image, choose_url: false }
+          - { label: "Опис головного фото (для Google)", name: hero_alt, widget: string }
+          - { label: "Відео першого екрана на телефоні (вертикальне, без звуку)", name: hero_video, widget: file, choose_url: false, required: false }
+          - { label: "Відеоогляд на головній", name: tour_video, widget: file, choose_url: false, required: false }
+          - { label: "Фон: «Меблі на замовлення»", name: bg_catalog, widget: image, choose_url: false, required: false }
+          - { label: "Фон: «Портфоліо»", name: bg_portfolio, widget: image, choose_url: false, required: false }
+          - { label: "Фон: «Послуги»", name: bg_services, widget: image, choose_url: false, required: false }
+          - { label: "Фон: «Про нас»", name: bg_about, widget: image, choose_url: false, required: false }
+          - { label: "Фон: «Контакти»", name: bg_contacts, widget: image, choose_url: false, required: false }
+          - { label: "Фон: «Дякуємо»", name: bg_thanks, widget: image, choose_url: false, required: false }
+          - { label: "Фон: блок заявки внизу сторінок", name: bg_cta, widget: image, choose_url: false, required: false }
+          - { label: "Фон: «Власне виробництво» на головній", name: bg_production, widget: image, choose_url: false, required: false }

@@ -1,0 +1,147 @@
+{
+  "title": "Квартира в ЖК «Консул»",
+  "slug": "zhk-konsul",
+  "published": true,
+  "order": 3,
+  "featured": true,
+  "place": "ЖК «Консул», Одеса",
+  "categories": [
+    "kukhni",
+    "shafy",
+    "garderobni"
+  ],
+  "lead": "Кухня, пенали та передпокій, де продумана кожна деталь.",
+  "text": "Система пеналів поряд із кухнею приховує комунікації, а зовні виглядає як декоративна панель. Меблі стикуються зі стелею з акуратним тіньовим швом по периметру, а наповнення шаф продумане під техніку та речі господарів.\n\nУ передпокої — дзеркало в повний зріст із LED-контуром, відкрита вішалка з гачками та м’якою лавою, ніша з підсвічуванням і гардеробна секція для верхнього одягу.",
+  "features": [
+    "Пенали, що приховують комунікації",
+    "Тіньовий шов між меблями та стелею",
+    "Великі дзеркала з різними типами підсвічування",
+    "Передпокій: лава, гачки, ніша з підсвічуванням",
+    "Наповнення шаф — за бажанням господарів"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/zhk-konsul-01.jpg",
+      "main": true,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-02.jpg",
+      "main": false,
+      "cats": [
+        "kukhni",
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-03.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-04.jpg",
+      "main": false,
+      "cats": []
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-05.jpg",
+      "main": false,
+      "cats": [
+        "kukhni",
+        "vitalni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-06.jpg",
+      "main": false,
+      "cats": [
+        "vitalni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-07.jpg",
+      "main": false,
+      "cats": [
+        "kukhni",
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-08.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-09.jpg",
+      "main": false,
+      "cats": [
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-10.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-11.jpg",
+      "main": false,
+      "cats": [
+        "indyvidualni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-12.jpg",
+      "main": false,
+      "cats": []
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-13.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-14.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-15.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-16.jpg",
+      "main": false,
+      "cats": [
+        "garderobni"
+      ]
+    },
+    {
+      "image": "/media/uploads/zhk-konsul-17.jpg",
+      "main": false,
+      "cats": [
+        "garderobni"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "file": "/media/uploads/zhk-konsul-video-01.mp4"
+    }
+  ]
+}

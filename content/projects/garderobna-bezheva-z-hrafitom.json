@@ -1,0 +1,35 @@
+{
+  "title": "Гардеробна: беж і графіт",
+  "slug": "garderobna-bezheva-z-hrafitom",
+  "published": true,
+  "order": 14,
+  "featured": false,
+  "place": "Квартира, Одеса",
+  "categories": [
+    "garderobni"
+  ],
+  "lead": "П-подібна гардеробна з підсвічуванням.",
+  "text": "Бежеві полиці на графітовому фоні, підсвічування, шухляди та штанги на кількох рівнях.",
+  "features": [
+    "П-подібне планування",
+    "Підсвічування",
+    "Шухляди та штанги"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/garderobna-bezheva-z-hrafitom-01.jpg",
+      "main": true,
+      "cats": [
+        "garderobni"
+      ]
+    },
+    {
+      "image": "/media/uploads/garderobna-bezheva-z-hrafitom-02.jpg",
+      "main": false,
+      "cats": [
+        "garderobni"
+      ]
+    }
+  ],
+  "videos": []
+}

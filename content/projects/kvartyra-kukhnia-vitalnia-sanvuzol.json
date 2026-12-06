@@ -1,0 +1,174 @@
+{
+  "title": "Квартира в таунхаусі Harmony: кухня, вітальня та санвузол",
+  "slug": "kvartyra-kukhnia-vitalnia-sanvuzol",
+  "published": true,
+  "order": 2,
+  "featured": true,
+  "place": "Таунхаус Harmony, Одеса",
+  "categories": [
+    "kukhni",
+    "vitalni",
+    "tumby",
+    "fasady"
+  ],
+  "lead": "Кухня з фасадами Soft-touch, ТВ-тумба в тій самій стилістиці та санвузол із вінтажними акцентами.",
+  "text": "Кожну деталь кухні виготовлено за індивідуальним кресленням. Фасади з фарбованого МДФ мають приємне на дотик покриття Soft-touch, а стільниця та мийка — з кварцового агломерату, який не боїться вологи й щоденного навантаження.\n\nТВ-тумба з фарбованого МДФ продовжує стилістику кухні, тож вітальня стає природним продовженням кухонної зони. У санвузлі — меблі в сучасній класиці з вінтажними акцентами.",
+  "features": [
+    "Фасади: фарбований МДФ з покриттям Soft-touch",
+    "Стільниця та мийка з кварцового агломерату",
+    "Кожен елемент — за індивідуальним кресленням",
+    "ТВ-тумба з фарбованого МДФ у стилі кухні",
+    "Тумба для санвузла в сучасній класиці"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-01.jpg",
+      "main": true,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-02.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-03.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-04.jpg",
+      "main": false,
+      "cats": [
+        "kukhni",
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-05.jpg",
+      "main": false,
+      "cats": [
+        "kukhni",
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-06.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-07.jpg",
+      "main": false,
+      "cats": [
+        "kukhni",
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-08.jpg",
+      "main": false,
+      "cats": [
+        "kukhni"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-09.jpg",
+      "main": false,
+      "cats": [
+        "kukhni",
+        "fasady"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-10.jpg",
+      "main": false,
+      "cats": [
+        "tumby"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-11.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-12.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-13.jpg",
+      "main": false,
+      "cats": [
+        "tumby"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-14.jpg",
+      "main": false,
+      "cats": [
+        "tumby"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-15.jpg",
+      "main": false,
+      "cats": [
+        "tumby"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-16.jpg",
+      "main": false,
+      "cats": [
+        "tumby"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-17.jpg",
+      "main": false,
+      "cats": [
+        "vitalni",
+        "tumby"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-18.jpg",
+      "main": false,
+      "cats": [
+        "vitalni",
+        "tumby"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "file": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-video-01.mp4"
+    },
+    {
+      "file": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-video-02.mp4"
+    },
+    {
+      "file": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-video-03.mp4"
+    },
+    {
+      "file": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-video-04.mp4"
+    },
+    {
+      "file": "/media/uploads/kvartyra-kukhnia-vitalnia-sanvuzol-video-05.mp4"
+    }
+  ]
+}

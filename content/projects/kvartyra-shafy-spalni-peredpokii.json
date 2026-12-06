@@ -1,0 +1,89 @@
+{
+  "title": "Шафи у двох спальнях і передпокої",
+  "slug": "kvartyra-shafy-spalni-peredpokii",
+  "published": true,
+  "order": 10,
+  "featured": false,
+  "place": "Квартира, Одеса",
+  "categories": [
+    "shafy",
+    "spalni"
+  ],
+  "lead": "Три зони зберігання в одній квартирі.",
+  "text": "У спальні — шафа зі скляною вітриною в чорному профілі та підсвічуванням. У другій спальні — шафа з вбудованим туалетним столиком. У передпокої — кутова шафа з білими фасадами та стінова панель під дерево з гачками.",
+  "features": [
+    "Скляна вітрина з підсвічуванням",
+    "Вбудований туалетний столик",
+    "Кутова шафа в передпокої"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/kvartyra-shafy-spalni-peredpokii-01.jpg",
+      "main": true,
+      "cats": [
+        "shafy",
+        "spalni"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-shafy-spalni-peredpokii-02.jpg",
+      "main": false,
+      "cats": [
+        "shafy",
+        "spalni"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-shafy-spalni-peredpokii-03.jpg",
+      "main": false,
+      "cats": [
+        "shafy",
+        "spalni"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-shafy-spalni-peredpokii-04.jpg",
+      "main": false,
+      "cats": [
+        "shafy",
+        "spalni"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-shafy-spalni-peredpokii-05.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-shafy-spalni-peredpokii-06.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-shafy-spalni-peredpokii-07.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-shafy-spalni-peredpokii-08.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    },
+    {
+      "image": "/media/uploads/kvartyra-shafy-spalni-peredpokii-09.jpg",
+      "main": false,
+      "cats": [
+        "shafy"
+      ]
+    }
+  ],
+  "videos": []
+}

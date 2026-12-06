@@ -1,0 +1,27 @@
+{
+  "title": "Шафа-купе з дзеркалом",
+  "slug": "shafa-kupe-z-dzerkalom",
+  "published": true,
+  "order": 12,
+  "featured": false,
+  "place": "Квартира, Одеса",
+  "categories": [
+    "shafy"
+  ],
+  "lead": "Дзеркальні двері-купе та продумане наповнення.",
+  "text": "Шафа-купе з дзеркальними дверима, всередині — відкриті полиці та шухляди.",
+  "features": [
+    "Дзеркальні двері-купе",
+    "Відкриті полиці та шухляди"
+  ],
+  "photos": [
+    {
+      "image": "/media/uploads/shafa-kupe-z-dzerkalom-01.jpg",
+      "main": true,
+      "cats": [
+        "shafy"
+      ]
+    }
+  ],
+  "videos": []
+}
