@@ -229,6 +229,8 @@ ABOUT_IMG = photo(PG["about"].get("image"), "img/about") if PG["about"].get("ima
 
 # статичні файли: лого, іконки, адмінка
 shutil.copytree(os.path.join(ROOT, "static"), OUT, dirs_exist_ok=True)
+# вихідні фото/відео теж публікуються: з них адмінка показує мініатюри та предпросмотр
+shutil.copytree(os.path.join(ROOT, "media"), os.path.join(OUT, "media"), dirs_exist_ok=True)
 for f in ["style.css", "main.js"]:
     shutil.copy(os.path.join(ROOT, "build", "assets", f), img_out("assets/" + f))
 
